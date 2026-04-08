@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="menuButtons.png">
+	<!-- Created with Adobe Animate version 21.0.5.40714 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="credits button hover instance 10000" x="0" y="0" width="341" height="235"/>
+	<SubTexture name="credits button instance 10000" x="1021" y="0" width="296" height="202"/>
+	<SubTexture name="credits button hover instance 10000" x="1327" y="0" width="341" height="235"/>
+	<SubTexture name="credits button select instance 10001" x="1327" y="0" width="341" height="235"/>
+	<SubTexture name="credits button select instance 10002" x="351" y="0" width="321" height="220" frameX="-10" frameY="-7" frameWidth="341" frameHeight="235"/>
+	<SubTexture name="credits button select instance 10003" x="351" y="0" width="321" height="220" frameX="-10" frameY="-7" frameWidth="341" frameHeight="235"/>
+	<SubTexture name="credits button select instance 10004" x="682" y="0" width="329" height="227" frameX="-6" frameY="-4" frameWidth="341" frameHeight="235"/>
+	<SubTexture name="credits button select instance 10005" x="682" y="0" width="329" height="227" frameX="-6" frameY="-4" frameWidth="341" frameHeight="235"/>
+	<SubTexture name="credits button select instance 10006" x="682" y="0" width="329" height="227" frameX="-6" frameY="-4" frameWidth="341" frameHeight="235"/>
+	<SubTexture name="credits button select instance 10007" x="682" y="0" width="329" height="227" frameX="-6" frameY="-4" frameWidth="341" frameHeight="235"/>
+	<SubTexture name="credits button select instance 10008" x="682" y="0" width="329" height="227" frameX="-6" frameY="-4" frameWidth="341" frameHeight="235"/>
+	<SubTexture name="credits button select instance 10009" x="682" y="0" width="329" height="227" frameX="-6" frameY="-4" frameWidth="341" frameHeight="235"/>
+	<SubTexture name="freeplay button hover instance 10000" x="1678" y="0" width="340" height="192"/>
+	<SubTexture name="freeplay button instance 10000" x="0" y="245" width="336" height="183"/>
+	<SubTexture name="freeplay button select instance 10000" x="346" y="245" width="361" height="205"/>
+	<SubTexture name="settings button hover instance 10000" x="1410" y="245" width="348" height="160" frameX="-49" frameY="-81" frameWidth="397" frameHeight="241"/>
+	<SubTexture name="settings button hover instance 10001" x="1410" y="245" width="348" height="160" frameX="-49" frameY="-81" frameWidth="397" frameHeight="241"/>
+	<SubTexture name="settings button hover instance 10002" x="1410" y="245" width="348" height="160" frameX="-49" frameY="-81" frameWidth="397" frameHeight="241"/>
+	<SubTexture name="settings button hover instance 10003" x="1410" y="245" width="348" height="160" frameX="-49" frameY="-81" frameWidth="397" frameHeight="241"/>
+	<SubTexture name="settings button hover instance 10004" x="1410" y="245" width="348" height="160" frameX="-49" frameY="-81" frameWidth="397" frameHeight="241"/>
+	<SubTexture name="settings button hover instance 10005" x="1410" y="245" width="348" height="160" frameX="-49" frameY="-81" frameWidth="397" frameHeight="241"/>
+	<SubTexture name="settings button hover instance 10006" x="1410" y="245" width="348" height="160" frameX="-49" frameY="-81" frameWidth="397" frameHeight="241"/>
+	<SubTexture name="settings button hover instance 10007" x="1410" y="245" width="348" height="160" frameX="-49" frameY="-81" frameWidth="397" frameHeight="241"/>
+	<SubTexture name="settings button hover instance 10008" x="0" y="460" width="349" height="161" frameX="0" frameY="0" frameWidth="397" frameHeight="241"/>
+	<SubTexture name="settings button instance 10000" x="359" y="460" width="338" height="152"/>
+	<SubTexture name="settings button select instance 10000" x="707" y="460" width="365" height="169"/>
+	<SubTexture name="story button hover instance 10000" x="0" y="639" width="329" height="201"/>
+	<SubTexture name="story button instance 10000" x="339" y="639" width="304" height="182"/>
+	<SubTexture name="story button instance 10001" x="339" y="639" width="304" height="182"/>
+	<SubTexture name="story button select instance 10000" x="653" y="639" width="346" height="213"/>
+</TextureAtlas>

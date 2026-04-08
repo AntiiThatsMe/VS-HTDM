@@ -1,0 +1,116 @@
+{
+	"storyName": "",
+	"difficulties": "Normal",
+	"hideFreeplay": false,
+	"weekBackground": "",
+	"weekBefore": "tutorial",
+	"freeplayColor": [
+		0,
+		1103,
+		0
+	],
+	"startUnlocked": true,
+	"hideStoryMode": true,
+	"songs": [
+		[
+			"Sideline",
+			"bar",
+			[
+				122,
+				88,
+				83
+			]
+		],
+		[
+			"Initial",
+			"htdm-paper",
+			[
+				187,
+				165,
+				152
+			]
+		],
+		[
+			"Rediscovery",
+			"htdm-discover",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"Stitching",
+			"stitch",
+			[
+				204,
+				169,
+				134
+			]
+		],
+		[
+			"Quickdraw",
+			"drew",
+			[
+				255,
+				213,
+				186
+			]
+		],
+		[
+			"Cya",
+			"coolguy",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"The Steppers",
+			"thingamajig",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"Jared",
+			"jared",
+			[
+				235,
+				252,
+				219
+			]
+		],
+		[
+			"Fishy Glens Battle Boogie",
+			"fishy-friend",
+			[
+				255,
+				224,
+				178
+			]
+		],
+		[
+			"Boingilyoing",
+			"piggy-p",
+			[
+				255,
+				221,
+				238
+			]
+		]
+
+
+		
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": ""
+}

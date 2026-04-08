@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="rediscovery2.png">
+	<!-- Created with Adobe Animate version 21.0.5.40714 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="sh instance 10000" x="10" y="10" width="592" height="670" frameX="-13" frameY="-63" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10001" x="10" y="10" width="592" height="670" frameX="-13" frameY="-63" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10002" x="612" y="10" width="575" height="730" frameX="0" frameY="-10" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10003" x="612" y="10" width="575" height="730" frameX="0" frameY="-10" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10004" x="1197" y="10" width="549" height="727" frameX="-11" frameY="0" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10005" x="1197" y="10" width="549" height="727" frameX="-11" frameY="0" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10006" x="1756" y="10" width="548" height="727" frameX="-11" frameY="0" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10007" x="1756" y="10" width="548" height="727" frameX="-11" frameY="0" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10008" x="1756" y="10" width="548" height="727" frameX="-11" frameY="0" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10009" x="1756" y="10" width="548" height="727" frameX="-11" frameY="0" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10010" x="1756" y="10" width="548" height="727" frameX="-11" frameY="0" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10011" x="1756" y="10" width="548" height="727" frameX="-11" frameY="0" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10012" x="1756" y="10" width="548" height="727" frameX="-11" frameY="0" frameWidth="605" frameHeight="740"/>
+	<SubTexture name="sh instance 10013" x="1756" y="10" width="548" height="727" frameX="-11" frameY="0" frameWidth="605" frameHeight="740"/>
+</TextureAtlas>

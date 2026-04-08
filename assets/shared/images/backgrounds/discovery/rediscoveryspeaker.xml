@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="rediscoveryspeaker.png">
+	<!-- Created with Adobe Animate version 21.0.5.40714 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="speaku instance 10000" x="10" y="10" width="237" height="268"/>
+	<SubTexture name="speaku instance 10001" x="10" y="10" width="237" height="268"/>
+	<SubTexture name="speaku instance 10002" x="10" y="10" width="237" height="268"/>
+	<SubTexture name="speaku instance 10003" x="257" y="10" width="228" height="259" frameX="-1" frameY="-9" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10004" x="257" y="10" width="228" height="259" frameX="-1" frameY="-9" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10005" x="257" y="10" width="228" height="259" frameX="-1" frameY="-9" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10006" x="257" y="10" width="228" height="259" frameX="-1" frameY="-9" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10007" x="495" y="10" width="187" height="224" frameX="0" frameY="-44" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10008" x="495" y="10" width="187" height="224" frameX="0" frameY="-44" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10009" x="495" y="10" width="187" height="224" frameX="0" frameY="-44" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10010" x="495" y="10" width="187" height="224" frameX="0" frameY="-44" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10011" x="495" y="10" width="187" height="224" frameX="0" frameY="-44" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10012" x="692" y="10" width="186" height="224" frameX="-1" frameY="-44" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10013" x="692" y="10" width="186" height="224" frameX="-1" frameY="-44" frameWidth="237" frameHeight="268"/>
+	<SubTexture name="speaku instance 10014" x="692" y="10" width="186" height="224" frameX="-1" frameY="-44" frameWidth="237" frameHeight="268"/>
+</TextureAtlas>

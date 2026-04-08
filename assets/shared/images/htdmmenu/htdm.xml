@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="htdm.png">
+	<!-- Created with Adobe Animate version 21.0.5.40714 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="htdm-idle instance 10000" x="0" y="0" width="352" height="597"/>
+	<SubTexture name="htdm-idle instance 10001" x="0" y="0" width="352" height="597"/>
+	<SubTexture name="htdm-idle instance 10002" x="0" y="0" width="352" height="597"/>
+	<SubTexture name="htdm-idle instance 10003" x="0" y="0" width="352" height="597"/>
+	<SubTexture name="htdm-idle instance 10004" x="362" y="0" width="345" height="593" frameX="-3" frameY="-4" frameWidth="352" frameHeight="597"/>
+	<SubTexture name="htdm-idle instance 10005" x="362" y="0" width="345" height="593" frameX="-3" frameY="-4" frameWidth="352" frameHeight="597"/>
+	<SubTexture name="htdm-idle instance 10006" x="362" y="0" width="345" height="593" frameX="-3" frameY="-4" frameWidth="352" frameHeight="597"/>
+	<SubTexture name="htdm-idle instance 10007" x="362" y="0" width="345" height="593" frameX="-3" frameY="-4" frameWidth="352" frameHeight="597"/>
+	<SubTexture name="htdm-intro instance 10000" x="717" y="0" width="0" height="0" frameX="0" frameY="-355" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10001" x="717" y="0" width="0" height="0" frameX="0" frameY="-355" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10002" x="717" y="0" width="0" height="0" frameX="0" frameY="-355" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10003" x="727" y="0" width="295" height="720" frameX="-606" frameY="0" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10004" x="727" y="0" width="295" height="720" frameX="-606" frameY="0" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10005" x="727" y="0" width="295" height="720" frameX="-606" frameY="0" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10006" x="1032" y="0" width="336" height="753" frameX="-460" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10007" x="1032" y="0" width="336" height="753" frameX="-460" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10008" x="1032" y="0" width="336" height="753" frameX="-460" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10009" x="1378" y="0" width="333" height="736" frameX="-431" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10010" x="1378" y="0" width="333" height="736" frameX="-431" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10011" x="1378" y="0" width="333" height="736" frameX="-431" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10012" x="1721" y="0" width="325" height="722" frameX="-429" frameY="-177" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10013" x="1721" y="0" width="325" height="722" frameX="-429" frameY="-177" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10014" x="1721" y="0" width="325" height="722" frameX="-429" frameY="-177" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10015" x="2056" y="0" width="302" height="685" frameX="-458" frameY="-186" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10016" x="2056" y="0" width="302" height="685" frameX="-458" frameY="-186" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10017" x="2368" y="0" width="323" height="631" frameX="-437" frameY="-186" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10018" x="2368" y="0" width="323" height="631" frameX="-437" frameY="-186" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10019" x="2701" y="0" width="334" height="654" frameX="-457" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10020" x="2701" y="0" width="334" height="654" frameX="-457" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10021" x="3045" y="0" width="314" height="693" frameX="-477" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10022" x="3045" y="0" width="314" height="693" frameX="-477" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10023" x="3369" y="0" width="293" height="684" frameX="-474" frameY="-187" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10024" x="3672" y="0" width="292" height="684" frameX="-476" frameY="-189" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10025" x="3974" y="0" width="311" height="630" frameX="-457" frameY="-189" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10026" x="3974" y="0" width="311" height="630" frameX="-457" frameY="-189" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10027" x="0" y="763" width="333" height="655" frameX="-460" frameY="-189" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10028" x="0" y="763" width="333" height="655" frameX="-460" frameY="-189" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10029" x="343" y="763" width="312" height="694" frameX="-481" frameY="-189" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10030" x="665" y="763" width="284" height="736" frameX="-484" frameY="-204" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10031" x="959" y="763" width="306" height="728" frameX="-485" frameY="-203" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10032" x="1275" y="763" width="548" height="784" frameX="-375" frameY="-229" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10033" x="1275" y="763" width="548" height="784" frameX="-375" frameY="-229" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10034" x="1833" y="763" width="381" height="568" frameX="-449" frameY="-457" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10035" x="1833" y="763" width="381" height="568" frameX="-449" frameY="-457" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10036" x="1833" y="763" width="381" height="568" frameX="-449" frameY="-457" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10037" x="2224" y="763" width="366" height="594" frameX="-456" frameY="-417" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10038" x="2224" y="763" width="366" height="594" frameX="-456" frameY="-417" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10039" x="2600" y="763" width="352" height="597" frameX="-464" frameY="-417" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10040" x="2600" y="763" width="352" height="597" frameX="-464" frameY="-417" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10041" x="2962" y="763" width="352" height="597" frameX="-464" frameY="-417" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10042" x="2962" y="763" width="352" height="597" frameX="-464" frameY="-417" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10043" x="3324" y="763" width="345" height="593" frameX="-468" frameY="-421" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10044" x="3324" y="763" width="345" height="593" frameX="-468" frameY="-421" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10045" x="3679" y="763" width="345" height="593" frameX="-468" frameY="-421" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10046" x="3679" y="763" width="345" height="593" frameX="-468" frameY="-421" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10047" x="2600" y="763" width="352" height="597" frameX="-464" frameY="-417" frameWidth="923" frameHeight="1025"/>
+	<SubTexture name="htdm-intro instance 10048" x="2600" y="763" width="352" height="597" frameX="-464" frameY="-417" frameWidth="923" frameHeight="1025"/>
+</TextureAtlas>

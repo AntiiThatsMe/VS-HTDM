@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="diff.png">
+	<!-- Created with Adobe Animate version 21.0.5.40714 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="easy instance 10000" x="0" y="0" width="402" height="363"/>
+	<SubTexture name="hard instance 10000" x="412" y="0" width="403" height="363"/>
+	<SubTexture name="normal instance 10000" x="825" y="0" width="402" height="363"/>
+</TextureAtlas>

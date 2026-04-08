@@ -1,0 +1,59 @@
+{
+	"storyName": "It's Back!",
+	"difficulties": "Normal",
+	"hideFreeplay": false,
+	"weekBackground": "papernew",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"htdm",
+		"bf-draw",
+		"gf-draw"
+	],
+	"songs": [
+		[
+			"Drawing",
+			"htdm",
+			[
+				255,
+				218,
+				193
+			]
+		],
+		[
+			"Golden Time",
+			"htdm-pissed",
+			[
+				255,
+				218,
+				193
+			]
+		],
+		[
+			"Complication",
+			"htdm-complex",
+			[
+				255,
+				218,
+				193
+			]
+		],
+		[
+			"Paperthin",
+			"htdm-stick",
+			[
+				204,
+				204,
+				204
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "How to Draw Me!",
+	"hiddenUntilUnlocked": false
+}
