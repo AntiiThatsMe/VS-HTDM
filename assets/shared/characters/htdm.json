@@ -1,58 +1,47 @@
 {
 	"animations": [
 		{
-			"loop": false,
-			"offsets": [
-				50,
-				95
-			],
-			"anim": "idle",
-			"fps": 24,
-			"name": "Idle",
-			"indices": []
-		},
-		{
-			"loop": false,
 			"offsets": [
 				-634,
 				24
 			],
+			"indices": [],
+			"fps": 16,
 			"anim": "singLEFT",
-			"fps": 24,
-			"name": "left",
-			"indices": []
+			"loop": false,
+			"name": "left"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				13,
 				121
 			],
+			"indices": [],
+			"fps": 16,
 			"anim": "singUP",
-			"fps": 24,
-			"name": "up",
-			"indices": []
+			"loop": false,
+			"name": "up"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-985,
 				34
 			],
+			"indices": [],
+			"fps": 16,
 			"anim": "singRIGHT",
-			"fps": 24,
-			"name": "right",
-			"indices": []
+			"loop": false,
+			"name": "right"
 		},
 		{
 			"offsets": [
 				-657,
 				-38
 			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singDOWN",
 			"indices": [],
+			"fps": 16,
+			"anim": "singDOWN",
+			"loop": false,
 			"name": "Down"
 		},
 		{
@@ -60,10 +49,10 @@
 				-636,
 				24
 			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singLEFT-alt",
 			"indices": [],
+			"fps": 16,
+			"anim": "singLEFT-alt",
+			"loop": false,
 			"name": "ChromaticLeft"
 		},
 		{
@@ -71,10 +60,10 @@
 				10,
 				122
 			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singUP-alt",
 			"indices": [],
+			"fps": 16,
+			"anim": "singUP-alt",
+			"loop": false,
 			"name": "ChromaticUp"
 		},
 		{
@@ -82,10 +71,10 @@
 				-984,
 				34
 			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singRIGHT-alt",
 			"indices": [],
+			"fps": 16,
+			"anim": "singRIGHT-alt",
+			"loop": false,
 			"name": "ChromaticRight"
 		},
 		{
@@ -93,11 +82,22 @@
 				-650,
 				-40
 			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singDOWN-alt",
 			"indices": [],
+			"fps": 16,
+			"anim": "singDOWN-alt",
+			"loop": false,
 			"name": "ChromaticDown"
+		},
+		{
+			"offsets": [
+				50,
+				95
+			],
+			"indices": [],
+			"fps": 20,
+			"anim": "idle",
+			"loop": false,
+			"name": "Idle"
 		}
 	],
 	"vocals_file": "",

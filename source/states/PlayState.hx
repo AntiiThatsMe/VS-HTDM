@@ -2880,6 +2880,13 @@ class PlayState extends MusicBeatState
 		if (songName != 'tutorial')
 			camZooming = true;
 
+		var i:Int = notes.members.indexOf(note);
+
+		if (note.isSustainNote){
+			notes.members[i].noAnimation = true;
+			dad.holdTimer = 0;
+		}
+
 		if(note.noteType == 'Hey!' && dad.animOffsets.exists('hey')) {
 			dad.playAnim('hey', true);
 			dad.specialAnim = true;
@@ -2925,6 +2932,13 @@ class PlayState extends MusicBeatState
 		if(result != LuaUtils.Function_Stop && result != LuaUtils.Function_StopHScript && result != LuaUtils.Function_StopAll) callOnHScript('goodNoteHitPre', [note]);
 
 		note.wasGoodHit = true;
+
+		var i:Int = notes.members.indexOf(note);
+
+		if (note.isSustainNote){
+			notes.members[i].noAnimation = true;
+			boyfriend.holdTimer = 0;
+		}
 
 		if (ClientPrefs.data.hitsoundVolume > 0 && !note.hitsoundDisabled)
 			FlxG.sound.play(Paths.sound(note.hitsound), ClientPrefs.data.hitsoundVolume);
